@@ -8,7 +8,7 @@ This section describes the user experience flow, navigation patterns, and intera
 
 The following diagram illustrates the complete user journey from initial launch to the primary app experience:
 
-![Wireframe](https://drive.google.com/file/d/1xwDa4xQ-OBrpeBFqqXalTlZxfBh_9Bjo/view?usp=sharing)
+![Wireframe](https://github.com/ekambeer-grewal/Nurtured-by-Nature/blob/150d53854d9fcb5c1c654a0858f175491f29118b/assets/Screenshot%202025-12-15%20172100.png)
 
 ---
 
