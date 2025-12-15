@@ -1,1 +1,0 @@
-![alt](https://github.com/ekambeer-grewal/Nurtured-by-Nature/blob/150d53854d9fcb5c1c654a0858f175491f29118b/docs/METRICS.md)
